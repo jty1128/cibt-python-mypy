@@ -1,19 +1,8 @@
 name: Tests
 
 on:
-  workflow_dispatch:
-  push:
-    branches: [main, master, 'release*']
-    tags: ['*']
   pull_request:
-    paths-ignore:
-    - 'docs/**'
-    - 'mypyc/doc/**'
-    - '**/*.rst'
-    - '**/*.md'
-    - .gitignore
-    - CREDITS
-    - LICENSE
+    branches: ["cibt-base-522fa4f18505"]
 
 permissions:
   contents: read
